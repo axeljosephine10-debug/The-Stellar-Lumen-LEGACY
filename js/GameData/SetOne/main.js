@@ -62,7 +62,7 @@ addLayer("main", {
   baseResource: "points",
   baseAmount() { return player.points },
   type: "normal",
-  exponent: "1e-3000",
+  exponent: "99.40",
   gainMult()
   {
     mult = new Decimal(1)
